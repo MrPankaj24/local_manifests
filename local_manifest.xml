@@ -1,45 +1,24 @@
 <?xml version='1.0' encoding='utf-8'?>
 <manifest>
-
-  
   <remote name="MrPankaj24" fetch="https://github.com/MrPankaj24/" clone-depth="1" />
-
   <remote name="goofy" fetch="https://github.com/goofyshwetank/" review="https://github.com/goofyshwetank/" clone-depth="1" />
 
-  
-
-  
-  <project path="device/samsung/m14x" name="android_device_samsung_m14x" remote="MrPankaj24" revision="main" />
-
+  <project path="device/samsung/m14x" name="android_device_samsung_m14x" remote="MrPankaj24" revision="binary-f" />
   <project path="device/samsung/s5e8535-common" name="android_device_samsung_s5e8535-common" remote="MrPankaj24" revision="lineage-23.2" />
+  <project path="vendor/samsung/m14x" name="android_vendor_samsung_m14x-" remote="MrPankaj24" revision="binary-f" />
 
-  <project path="vendor/samsung/m14x" name="android_vendor_samsung_m14x-" remote="MrPankaj24" revision="main" />
-
-  
   <project path="device/samsung_slsi/sepolicy" name="android_device_samsung_slsi_sepolicy" remote="goofy" revision="lineage-23.2" />
-
   <project path="kernel/samsung/s5e8535" name="android_kernel_samsung_s5e8_fork535" remote="goofy" revision="lineage-23.2" sync-s="true" />
-
   <project path="packages/apps/PhhIms" name="ims" remote="goofy" revision="main" sync-s="true" />
-
   <project path="hardware/samsung_slsi-linaro/config" name="android_hardware_samsung_slsi-linaro_config" remote="goofy" revision="lineage-23.2" />
-
   <project path="hardware/samsung_slsi-linaro/graphics" name="android_hardware_samsung_slsi-linaro_graphics" remote="goofy" revision="lineage-23.2" />
 
-  
-
   <project path="hardware/samsung" name="LineageOS/android_hardware_samsung" remote="github" revision="lineage-23.2" />
-
   <project path="hardware/samsung_slsi/libbt" name="LineageOS/android_hardware_samsung_slsi_libbt" remote="github" revision="lineage-23.2" />
-
   <project path="hardware/samsung_slsi/scsc_wifibt/wifi_hal" name="LineageOS/android_hardware_samsung_slsi_scsc_wifibt_wifi_hal" remote="github" revision="lineage-23.2" />
-
   <project path="hardware/samsung_slsi/scsc_wifibt/wpa_supplicant_lib" name="LineageOS/android_hardware_samsung_slsi_scsc_wifibt_wpa_supplicant_lib" remote="github" revision="lineage-23.2" />
-
   <project path="hardware/samsung_slsi-linaro/exynos" name="LineageOS/android_hardware_samsung_slsi-linaro_exynos" remote="github" revision="lineage-23.2" />
-
   <project path="hardware/samsung_slsi-linaro/exynos5" name="LineageOS/android_hardware_samsung_slsi-linaro_exynos5" remote="github" revision="lineage-23.2" />
-
-  <project path="hardware/samsung_slsi-linaro/openmax" name="LineageOS/android_hardware_samsung_slsi-linaro_openmax" remote="github" revision="lineage-23.2" />
-
-<project path="hardware/samsung_slsi-linaro/interfaces" name="LineageOS/android_hardware_samsung_slsi-linaro_interfaces" remote="github" revision="lineage-23.2" /></manifest>
+  <project path="hardware/samsung_slsi-linaro/openmax" name="LineageOS/android_hardware_samsung_slsi_linaro_openmax" remote="github" revision="lineage-23.2" />
+  <project path="hardware/samsung_slsi-linaro/interfaces" name="LineageOS/android_hardware_samsung_slsi-linaro_interfaces" remote="github" revision="lineage-23.2" />
+</manifest>
